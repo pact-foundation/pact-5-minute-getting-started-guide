@@ -161,7 +161,7 @@ The following code will create a mock service on `localhost:1234` which will res
 ```js
 // Setting up our test framework
 const chai = require("chai");
-const chaiAsPromised = require("chai-as-promised");
+const chaiAsPromised = require("chai-as-promised").default;
 chai.use(chaiAsPromised);
 const { expect } = chai;
 
@@ -316,7 +316,7 @@ We now need to perform the "provider verification" task, which involves the foll
 ```js
 const { Verifier } = require("@pact-foundation/pact");
 const chai = require('chai');
-const chaiAsPromised = require('chai-as-promised');
+const chaiAsPromised = require('chai-as-promised').default;
 chai.use(chaiAsPromised);
 const { server } = require("./provider.js");
 const { providerName, pactFile } = require("../pact.js");
