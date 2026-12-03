@@ -1,6 +1,6 @@
 const { Verifier } = require("@pact-foundation/pact");
 const chai = require('chai');
-const chaiAsPromised = require('chai-as-promised');
+const chaiAsPromised = require('chai-as-promised').default;
 chai.use(chaiAsPromised);
 const { server } = require("./provider.js");
 const { providerName, pactFile } = require("../pact.js");
