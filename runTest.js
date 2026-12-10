@@ -3,7 +3,7 @@ const { pactFile } = require("./pact.js");
 // Let's use async/await
 module.exports = {
   runTests: async (testType) => {
-    const Mocha = require("mocha");
+    const { Mocha } = require("mocha");
     const fs = require("fs");
     const path = require("path");
 

@@ -7,6 +7,10 @@ Provides runnable code to support the Pact 5 minute getting started guide on our
 
 If this is useful to you, please :star: the repo and help show your support!
 
+## Requirements
+
+Use Node.js 22.12.0 or newer with npm. CI tests Node.js 22 and 24 on Linux, macOS, and Windows.
+
 ## Ways to run
 
 > When you've picked an option, click the corresponding button
@@ -161,7 +165,7 @@ The following code will create a mock service on `localhost:1234` which will res
 ```js
 // Setting up our test framework
 const chai = require("chai");
-const chaiAsPromised = require("chai-as-promised");
+const chaiAsPromised = require("chai-as-promised").default;
 chai.use(chaiAsPromised);
 const { expect } = chai;
 
@@ -316,7 +320,7 @@ We now need to perform the "provider verification" task, which involves the foll
 ```js
 const { Verifier } = require("@pact-foundation/pact");
 const chai = require('chai');
-const chaiAsPromised = require('chai-as-promised');
+const chaiAsPromised = require('chai-as-promised').default;
 chai.use(chaiAsPromised);
 const { server } = require("./provider.js");
 const { providerName, pactFile } = require("../pact.js");
