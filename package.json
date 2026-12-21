@@ -21,7 +21,7 @@
     "get:broker": "echo 'fork a copy of https://replit.com/@pact/pactbroker and run npm test:broker when it has started'"
   },
   "devDependencies": {
-    "@pact-foundation/pact": "17.1.4",
+    "@pact-foundation/pact": "17.1.5",
     "@pact-foundation/pact-cli": "19.0.1",
     "chai": "4.5.0",
     "chai-as-promised": "8.0.2",
